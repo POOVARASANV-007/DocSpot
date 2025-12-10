@@ -1,0 +1,15 @@
+
+<svg width="400" height="120" viewBox="0 0 400 120" xmlns="http://www.w3.org/2000/svg">
+  <!-- Location Pin -->
+  <g transform="translate(20,10)">
+    <path d="M50 0c-27.6 0-50 20.9-50 46.7C0 78.4 50 120 50 120s50-41.6 50-73.3C100 20.9 77.6 0 50 0z" fill="#0F4C81"/>
+    <!-- White Cross -->
+    <rect x="42" y="30" width="16" height="40" fill="white"/>
+    <rect x="30" y="42" width="40" height="16" fill="white"/>
+  </g>
+
+  <!-- Text: DocSpot -->
+  <text x="150" y="70" font-family="Arial, Helvetica, sans-serif" font-size="48" fill="#0F4C81" font-weight="bold">
+    DocSpot
+  </text>
+</svg>
